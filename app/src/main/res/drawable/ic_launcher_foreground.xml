@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Television outline -->
+    <path
+        android:pathData="M25,31h58a9,9 0 0 1 9,9v28a9,9 0 0 1 -9,9h-58a9,9 0 0 1 -9,-9v-28a9,9 0 0 1 9,-9z"
+        android:fillColor="#00000000"
+        android:strokeColor="#F6C453"
+        android:strokeWidth="4.5"
+        android:strokeLineJoin="round" />
+    <!-- Headphone band -->
+    <path
+        android:pathData="M38,56a16,16 0 0 1 32,0"
+        android:fillColor="#00000000"
+        android:strokeColor="#5EEAD4"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+    <!-- Earcups -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M33,56h7a2,2 0 0 1 2,2v11a2,2 0 0 1 -2,2h-7a2,2 0 0 1 -2,-2v-11a2,2 0 0 1 2,-2z" />
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M68,56h7a2,2 0 0 1 2,2v11a2,2 0 0 1 -2,2h-7a2,2 0 0 1 -2,-2v-11a2,2 0 0 1 2,-2z" />
+    <!-- Signal accents -->
+    <path
+        android:pathData="M84,38a20,20 0 0 1 0,32"
+        android:fillColor="#00000000"
+        android:strokeColor="#F6C453"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+</vector>

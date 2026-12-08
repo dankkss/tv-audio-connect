@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Midnight and amber: a warm, living-room palette instead of the usual blue/purple. -->
+    <color name="colorPrimary">#F6C453</color>
+    <color name="colorPrimaryVariant">#D9A63A</color>
+    <color name="colorOnPrimary">#1A1200</color>
+
+    <color name="colorSecondary">#5EEAD4</color>
+    <color name="colorOnSecondary">#062B27</color>
+
+    <color name="colorBackground">#0A0D12</color>
+    <color name="colorOnBackground">#F4F7FB</color>
+
+    <color name="colorSurface">#141A22</color>
+    <color name="colorSurfaceRaised">#1B2430</color>
+    <color name="colorOnSurface">#F4F7FB</color>
+
+    <color name="colorError">#FF7A7A</color>
+    <color name="colorOnError">#1A0808</color>
+
+    <color name="status_ready">#5EEAD4</color>
+    <color name="status_warning">#F6C453</color>
+    <color name="status_disabled">#7C8A9E</color>
+    <color name="status_error">#FF7A7A</color>
+
+    <color name="card_overlay">#26303D</color>
+    <color name="text_muted">#93A1B5</color>
+    <color name="text_dim">#6F7F93</color>
+    <color name="surface_glass">#1A222C</color>
+    <color name="accent_soft">#33F6C453</color>
+    <color name="focus_ring">#F6C453</color>
+</resources>

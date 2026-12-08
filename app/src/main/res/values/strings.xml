@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">TV Audio Connect</string>
+    <string name="app_title">TV Audio Connect</string>
+    <string name="app_tagline">Your sound, one tap away</string>
+    <string name="version_format">v%1$s</string>
+
+    <string name="status_ready">Ready to connect</string>
+    <string name="status_bt_on">Bluetooth is on</string>
+    <string name="status_bt_off">Bluetooth is off</string>
+    <string name="status_enable_hint">Turn on Bluetooth in settings</string>
+    <string name="status_permission_required">Bluetooth permission needed</string>
+    <string name="status_permission_hint">Allow Nearby devices for this app</string>
+
+    <string name="paired_devices">Paired devices</string>
+    <plurals name="paired_devices_count">
+        <item quantity="one">%d device</item>
+        <item quantity="other">%d devices</item>
+    </plurals>
+    <string name="devices_empty_title">No paired devices yet</string>
+    <string name="devices_empty_body">Pair your headphones or speaker in the TV settings, then come back here.</string>
+    <string name="footer_hint">OK: connect or disconnect  ·  Hold OK: set default</string>
+
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="connect_device_description">Connect to %1$s</string>
+    <string name="disconnect_device_description">Disconnect %1$s</string>
+    <string name="unknown_device">Bluetooth device</string>
+    <string name="battery_level_description">%1$d%% battery</string>
+
+    <string name="device_type_headphones">Headphones</string>
+    <string name="device_type_speaker">Speaker</string>
+    <string name="device_type_remote">Remote</string>
+    <string name="device_type_other">Bluetooth device</string>
+
+    <string name="autoconnect_title">Auto-connect on launch</string>
+    <string name="autoconnect_desc_target">Default: %1$s</string>
+    <string name="autoconnect_desc_recent">Default: most recent device</string>
+    <string name="autoconnect_desc_disabled">Off — connect manually</string>
+    <string name="tag_default">DEFAULT</string>
+    <string name="set_as_default">Set as default</string>
+    <string name="clear_default">Clear default</string>
+    <string name="default_device_set">%1$s is now the default</string>
+    <string name="default_device_cleared">Default device cleared</string>
+
+    <string name="quick_connect_title">Quick connect</string>
+    <string name="quick_connect_connecting">Connecting to %1$s…</string>
+    <string name="quick_connect_no_device">No paired Bluetooth device found</string>
+    <string name="quick_connect_already_connected">%1$s is already connected</string>
+
+    <string name="startup_volume_title">Safe headphone volume</string>
+    <string name="startup_volume_desc_enabled">Starts at %1$d%% when connected</string>
+    <string name="startup_volume_desc_disabled">Off — keeps the current volume</string>
+    <string name="startup_volume_set">Startup volume set to %1$d%%</string>
+    <string name="startup_volume_disabled_toast">Startup volume disabled</string>
+
+    <string name="noise_control_activity_label">Noise control</string>
+    <string name="noise_control_title">Noise control</string>
+    <string name="noise_control_subtitle">Tap to cycle modes</string>
+    <string name="mute_remap_title">Mute button remap</string>
+    <string name="mute_remap_desc_on">Mute toggles noise modes</string>
+    <string name="mute_remap_desc_off">Mute works normally</string>
+    <string name="mute_watch_title">Noise control ready</string>
+    <string name="mute_watch_text">Mute toggles noise cancelling and transparency</string>
+    <string name="noise_control_badge_nc">NC</string>
+    <string name="noise_control_badge_ambient">AMB</string>
+    <string name="noise_control_badge_off">OFF</string>
+    <string name="noise_control_badge_unknown">--</string>
+    <string name="noise_control_toast_nc">Noise cancelling on</string>
+    <string name="noise_control_toast_ambient">Transparency on</string>
+    <string name="noise_control_toast_off">Noise control off</string>
+    <string name="noise_control_toast_updated">Noise mode updated</string>
+    <string name="noise_control_connecting">Connecting to %1$s…</string>
+    <string name="noise_control_no_device">No Sony headphones connected</string>
+    <string name="noise_control_failed">Noise control failed</string>
+    <string name="noise_control_permission">Allow Bluetooth access to control noise mode</string>
+    <string name="noise_control_timeout">No response from headphones</string>
+
+    <string name="tile_label">Bluetooth quick connect</string>
+    <string name="widget_name">Bluetooth audio</string>
+    <string name="widget_description">One-tap Bluetooth audio connection</string>
+</resources>
